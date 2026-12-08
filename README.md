@@ -43,7 +43,8 @@ PROCEDURE:
 - At the lower centre point, draw the Ø10 and Ø20 circles.
 - At both the left and right side centre points, draw the R7 (Ø14) and R10 (Ø20) circles.
 
-<p align="center"><img src="assets/fig_01.jpg" width="77%"></p>
+<img width="1532" height="1188" alt="fig_01" src="https://github.com/user-attachments/assets/d7905cff-e278-4c8c-b799-60e1a72b6ae3" />
+
 
 4. Complete the Inner Features
 
@@ -54,7 +55,8 @@ PROCEDURE:
 
 ---
 
-<p align="center"><img src="assets/fig_02.jpg" width="77%"></p>
+<img width="1532" height="844" alt="fig_02" src="https://github.com/user-attachments/assets/58fb0fc0-70ad-428a-b86b-ddbc0f320ca6" />
+
 
 5. Construct the Outer Profile
 
@@ -64,7 +66,8 @@ PROCEDURE:
 - Use the Mirror command for the geometry that needs to be symmetrical.
 - Check that the outer profile is smooth, continuous and symmetrical.
 
-<p align="center"><img src="assets/fig_03.jpg" width="85%"></p>
+<img width="1690" height="891" alt="fig_03" src="https://github.com/user-attachments/assets/5c24b150-23c8-4161-be8a-35cd52609c07" />
+
 
 ---
 
@@ -76,7 +79,8 @@ PROCEDURE:
 - Make sure no stray or incomplete geometry is left behind.
 - Verify the dimensions and constraints against the given drawing.
 
-<p align="center"><img src="assets/fig_04.jpg" width="83%"></p>
+<img width="1652" height="1022" alt="fig_04" src="https://github.com/user-attachments/assets/76d34222-64c5-4ba5-8f80-a4a18f54816e" />
+
 
 7. Final Verification
 
@@ -90,9 +94,11 @@ PROCEDURE:
 
 OUTPUT:
 
-<p align="center"><img src="assets/fig_05.jpg" width="87%"></p>
+<img width="1700" height="704" alt="fig_05" src="https://github.com/user-attachments/assets/070d829f-bec6-404b-bc1e-5b7eb0538ab0" />
 
-<p align="center"><img src="assets/fig_06.png" width="93%"></p>
+
+<img width="1092" height="768" alt="fig_06" src="https://github.com/user-attachments/assets/24fbd1e0-addf-476d-ab3c-0e96929bda06" />
+
 
 RESULT:  
 THUS the given sketch is drawn and drafted using fusion 360 tool
